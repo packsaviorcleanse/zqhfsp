@@ -1,0 +1,45 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+.git
+.claude/
+.codex/
+.serena/
+.artifacts/
+artifacts/
+e2e/
+.pytest_cache/
+.DS_Store
+
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+
+backend/.venv/
+backend/data/
+backend/uploads/
+backend/**/*.pyc
+**/__pycache__/
+
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+backend/auth/node_modules/
+
+EURUSD_M1.csv
+datasets/*
+!datasets/.gitkeep
+.env
+deployment/client_secret_*.json
+deployment/google-oauth-client.json
+graphify-out/
+
+# Generated matching source offer; recreated for every Pine-enabled build.
+frontend/public/source/
+
+# Private benchmark results and local generated instance snapshots.
+benchmark/results/
+deployment/instance-snapshots/
+
+# Personal signing/encryption keys and downloaded feeds are private local state.
+.artifacts/personal/

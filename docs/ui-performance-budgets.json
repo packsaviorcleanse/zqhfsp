@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 4,
+  "gzipBytes": {
+    "publicInitial": 184320,
+    "authenticatedInitial": 266240,
+    "routeChunk": 184320,
+    "chartWorkspaceGraph": 563200,
+    "stylesheetTotal": 71680,
+    "pineWorker": 250000
+  },
+  "rawBytes": {
+    "initialEntry": 600000,
+    "routeChunk": 750000,
+    "chartChunk": 1050000,
+    "stylesheet": 300000,
+    "font": 180000,
+    "fontTotal": 368640,
+    "fontCount": 30,
+    "image": 500000,
+    "productDemoMediaTotal": 1000000,
+    "pineWorker": 926000
+  },
+  "runtime": {
+    "lcpMs": 2500,
+    "interactionP95Ms": 200,
+    "layoutShift": 0.1,
+    "routeTransitionResponseMs": 100,
+    "sixteenPaneFrameP95Ms": 60,
+    "sixteenPaneFanoutMs": 300,
+    "sixteenPaneResizeStressP95Ms": 600,
+    "longListRows": 200,
+    "longListInitialRows": 100
+  }
+}

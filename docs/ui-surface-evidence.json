@@ -1,0 +1,864 @@
+{
+  "schemaVersion": 2,
+  "platform": "darwin",
+  "routeGaps": {},
+  "panels": {
+    "Journal": { "states": { "default": { "viewports": ["mobile", "tablet", "desktop"], "evidence": {
+      "mobile": { "spec": "e2e/remaining-panels.states.visual.spec.ts", "snapshot": "panel-journal.png", "captureMode": "element" }, "tablet": { "spec": "e2e/remaining-panels.states.visual.spec.ts", "snapshot": "panel-journal.png", "captureMode": "element" }, "desktop": { "spec": "e2e/remaining-panels.states.visual.spec.ts", "snapshot": "panel-journal.png", "captureMode": "element" }
+    } } } },
+    "Watchlist": { "states": { "default": { "viewports": ["mobile", "tablet", "desktop"], "evidence": {
+      "mobile": { "spec": "e2e/remaining-panels.states.visual.spec.ts", "snapshot": "panel-watchlist.png", "captureMode": "element" }, "tablet": { "spec": "e2e/remaining-panels.states.visual.spec.ts", "snapshot": "panel-watchlist.png", "captureMode": "element" }, "desktop": { "spec": "e2e/remaining-panels.states.visual.spec.ts", "snapshot": "panel-watchlist.png", "captureMode": "element" }
+    } } } },
+    "Quant assistant": { "states": { "default": { "viewports": ["mobile", "tablet", "desktop"], "evidence": {
+      "mobile": { "spec": "e2e/remaining-panels.states.visual.spec.ts", "snapshot": "panel-quant.png", "captureMode": "element" }, "tablet": { "spec": "e2e/remaining-panels.states.visual.spec.ts", "snapshot": "panel-quant.png", "captureMode": "element" }, "desktop": { "spec": "e2e/remaining-panels.states.visual.spec.ts", "snapshot": "panel-quant.png", "captureMode": "element" }
+    } } } },
+    "Data Window": { "states": { "default": { "viewports": ["mobile", "tablet", "desktop"], "evidence": {
+      "mobile": { "spec": "e2e/remaining-panels.states.visual.spec.ts", "snapshot": "panel-data-window.png", "captureMode": "element" }, "tablet": { "spec": "e2e/remaining-panels.states.visual.spec.ts", "snapshot": "panel-data-window.png", "captureMode": "element" }, "desktop": { "spec": "e2e/remaining-panels.states.visual.spec.ts", "snapshot": "panel-data-window.png", "captureMode": "element" }
+    } } } },
+    "Objects": { "states": { "default": { "viewports": ["mobile", "tablet", "desktop"], "evidence": {
+      "mobile": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "panel-objects.png", "captureMode": "element" }, "tablet": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "panel-objects.png", "captureMode": "element" }, "desktop": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "panel-objects.png", "captureMode": "element" }
+    } } } },
+    "Indicator editor": { "states": { "default": { "viewports": ["mobile", "tablet", "desktop"], "evidence": {
+      "mobile": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "panel-indicator-editor.png", "captureMode": "element" }, "tablet": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "panel-indicator-editor.png", "captureMode": "element" }, "desktop": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "panel-indicator-editor.png", "captureMode": "element" }
+    } } } },
+    "Order Book": { "states": { "default": { "viewports": ["mobile", "tablet", "desktop", "tradingDesktop"], "evidence": {
+      "mobile": { "spec": "e2e/live-feed.states.visual.spec.ts", "snapshot": "order-book.png", "captureMode": "element" },
+      "tablet": { "spec": "e2e/live-feed.states.visual.spec.ts", "snapshot": "order-book.png", "captureMode": "element" },
+      "desktop": { "spec": "e2e/live-feed.states.visual.spec.ts", "snapshot": "order-book.png", "captureMode": "element" },
+      "tradingDesktop": { "spec": "e2e/live-feed.states.visual.spec.ts", "snapshot": "order-book.png", "captureMode": "element" }
+    } } } },
+    "Alerts": { "states": { "default": { "viewports": ["mobile", "tablet", "desktop", "tradingDesktop"], "evidence": {
+      "mobile": { "spec": "e2e/live-feed.states.visual.spec.ts", "snapshot": "alerts.png", "captureMode": "element" },
+      "tablet": { "spec": "e2e/live-feed.states.visual.spec.ts", "snapshot": "alerts.png", "captureMode": "element" },
+      "desktop": { "spec": "e2e/live-feed.states.visual.spec.ts", "snapshot": "alerts.png", "captureMode": "element" },
+      "tradingDesktop": { "spec": "e2e/live-feed.states.visual.spec.ts", "snapshot": "alerts.png", "captureMode": "element" }
+    } } } },
+    "Order ticket": { "states": { "default": { "viewports": ["mobile", "tablet", "desktop", "tradingDesktop"], "evidence": {
+      "mobile": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "order-ticket.png", "captureMode": "element" },
+      "tablet": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "order-ticket.png", "captureMode": "element" },
+      "desktop": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "order-ticket.png", "captureMode": "element" },
+      "tradingDesktop": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "order-ticket.png", "captureMode": "element" }
+    } } } },
+    "Replay transport": { "states": { "default": { "viewports": ["mobile", "tablet", "desktop", "tradingDesktop"], "evidence": {
+      "mobile": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "replay-transport.png", "captureMode": "element" },
+      "tablet": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "replay-transport.png", "captureMode": "element" },
+      "desktop": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "replay-transport.png", "captureMode": "element" },
+      "tradingDesktop": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "replay-transport.png", "captureMode": "element" }
+    } } } }
+  },
+  "overlays": {
+    "command palette": { "states": { "open": { "viewports": ["mobile", "tablet", "desktop"], "evidence": {
+      "mobile": { "spec": "e2e/navigation-productivity-overlays.visual.spec.ts", "snapshot": "overlay-command-palette.png", "captureMode": "viewport" },
+      "tablet": { "spec": "e2e/navigation-productivity-overlays.visual.spec.ts", "snapshot": "overlay-command-palette.png", "captureMode": "viewport" },
+      "desktop": { "spec": "e2e/navigation-productivity-overlays.visual.spec.ts", "snapshot": "overlay-command-palette.png", "captureMode": "viewport" }
+    } } } },
+    "shortcut catalog": { "states": { "open": { "viewports": ["mobile", "tablet", "desktop"], "evidence": {
+      "mobile": { "spec": "e2e/navigation-productivity-overlays.visual.spec.ts", "snapshot": "overlay-shortcut-catalog.png", "captureMode": "viewport" },
+      "tablet": { "spec": "e2e/navigation-productivity-overlays.visual.spec.ts", "snapshot": "overlay-shortcut-catalog.png", "captureMode": "viewport" },
+      "desktop": { "spec": "e2e/navigation-productivity-overlays.visual.spec.ts", "snapshot": "overlay-shortcut-catalog.png", "captureMode": "viewport" }
+    } } } },
+    "account menu": { "states": { "open": { "viewports": ["mobile", "tablet", "desktop"], "evidence": {
+      "mobile": { "spec": "e2e/navigation-productivity-overlays.visual.spec.ts", "snapshot": "overlay-account-menu.png", "captureMode": "viewport" },
+      "tablet": { "spec": "e2e/navigation-productivity-overlays.visual.spec.ts", "snapshot": "overlay-account-menu.png", "captureMode": "viewport" },
+      "desktop": { "spec": "e2e/navigation-productivity-overlays.visual.spec.ts", "snapshot": "overlay-account-menu.png", "captureMode": "viewport" }
+    } } } },
+    "mobile navigation": { "states": { "open": { "viewports": ["mobile"], "evidence": {
+      "mobile": { "spec": "e2e/navigation-productivity-overlays.visual.spec.ts", "snapshot": "overlay-mobile-navigation.png", "captureMode": "viewport" }
+    } } } },
+    "trade review drawer": { "states": { "open": { "viewports": ["mobile", "tablet", "desktop"], "evidence": {
+      "mobile": { "spec": "e2e/navigation-productivity-overlays.visual.spec.ts", "snapshot": "overlay-trade-review-drawer.png", "captureMode": "viewport" },
+      "tablet": { "spec": "e2e/navigation-productivity-overlays.visual.spec.ts", "snapshot": "overlay-trade-review-drawer.png", "captureMode": "viewport" },
+      "desktop": { "spec": "e2e/navigation-productivity-overlays.visual.spec.ts", "snapshot": "overlay-trade-review-drawer.png", "captureMode": "viewport" }
+    } } } },
+    "add trade flow": { "states": { "open": { "viewports": ["mobile", "tablet", "desktop"], "evidence": {
+      "mobile": { "spec": "e2e/journal-trades.states.visual.spec.ts", "snapshot": "journal-trades-add-trade.png", "captureMode": "viewport" },
+      "tablet": { "spec": "e2e/journal-trades.states.visual.spec.ts", "snapshot": "journal-trades-add-trade.png", "captureMode": "viewport" },
+      "desktop": { "spec": "e2e/journal-trades.states.visual.spec.ts", "snapshot": "journal-trades-add-trade.png", "captureMode": "viewport" }
+    } } } },
+    "journal import flow": { "states": { "open": { "viewports": ["mobile", "tablet", "desktop"], "evidence": {
+      "mobile": { "spec": "e2e/journal-trades.states.visual.spec.ts", "snapshot": "journal-trades-import.png", "captureMode": "viewport" },
+      "tablet": { "spec": "e2e/journal-trades.states.visual.spec.ts", "snapshot": "journal-trades-import.png", "captureMode": "viewport" },
+      "desktop": { "spec": "e2e/journal-trades.states.visual.spec.ts", "snapshot": "journal-trades-import.png", "captureMode": "viewport" }
+    } } } },
+    "broker connection flow": { "states": { "open": { "viewports": ["mobile", "tablet", "desktop"], "evidence": {
+      "mobile": { "spec": "e2e/consequential-overlays.visual.spec.ts", "snapshot": "overlay-broker-connection.png", "captureMode": "viewport" },
+      "tablet": { "spec": "e2e/consequential-overlays.visual.spec.ts", "snapshot": "overlay-broker-connection.png", "captureMode": "viewport" },
+      "desktop": { "spec": "e2e/consequential-overlays.visual.spec.ts", "snapshot": "overlay-broker-connection.png", "captureMode": "viewport" }
+    } } } },
+    "workspace sharing": { "states": { "open": { "viewports": ["mobile", "tablet", "desktop"], "evidence": {
+      "mobile": { "spec": "e2e/consequential-overlays.visual.spec.ts", "snapshot": "overlay-workspace-sharing.png", "captureMode": "viewport" },
+      "tablet": { "spec": "e2e/consequential-overlays.visual.spec.ts", "snapshot": "overlay-workspace-sharing.png", "captureMode": "viewport" },
+      "desktop": { "spec": "e2e/consequential-overlays.visual.spec.ts", "snapshot": "overlay-workspace-sharing.png", "captureMode": "viewport" }
+    } } } },
+    "chart settings": { "states": { "open": { "viewports": ["mobile", "tablet", "desktop", "tradingDesktop"], "evidence": {
+      "mobile": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "overlay-chart-settings.png", "captureMode": "element" }, "tablet": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "overlay-chart-settings.png", "captureMode": "element" }, "desktop": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "overlay-chart-settings.png", "captureMode": "element" }, "tradingDesktop": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "overlay-chart-settings.png", "captureMode": "element" }
+    } } } },
+    "indicator settings": { "states": { "open": { "viewports": ["mobile", "tablet", "desktop", "tradingDesktop"], "evidence": {
+      "mobile": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "overlay-indicator-settings.png", "captureMode": "element" }, "tablet": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "overlay-indicator-settings.png", "captureMode": "element" }, "desktop": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "overlay-indicator-settings.png", "captureMode": "element" }, "tradingDesktop": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "overlay-indicator-settings.png", "captureMode": "element" }
+    } } } },
+    "drawing settings": { "states": { "open": { "viewports": ["mobile", "tablet", "desktop", "tradingDesktop"], "evidence": {
+      "mobile": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "overlay-drawing-settings.png", "captureMode": "element" }, "tablet": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "overlay-drawing-settings.png", "captureMode": "element" }, "desktop": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "overlay-drawing-settings.png", "captureMode": "element" }, "tradingDesktop": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "overlay-drawing-settings.png", "captureMode": "element" }
+    } } } },
+    "symbol search": { "states": { "open": { "viewports": ["mobile", "tablet", "desktop", "tradingDesktop"], "evidence": {
+      "mobile": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "overlay-symbol-search.png", "captureMode": "element" }, "tablet": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "overlay-symbol-search.png", "captureMode": "element" }, "desktop": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "overlay-symbol-search.png", "captureMode": "element" }, "tradingDesktop": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "overlay-symbol-search.png", "captureMode": "element" }
+    } } } },
+    "radial drawing toolbox": { "states": { "open": { "viewports": ["mobile", "tablet", "desktop", "tradingDesktop"], "evidence": {
+      "mobile": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "overlay-radial-drawing-toolbox.png", "captureMode": "element" }, "tablet": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "overlay-radial-drawing-toolbox.png", "captureMode": "element" }, "desktop": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "overlay-radial-drawing-toolbox.png", "captureMode": "element" }, "tradingDesktop": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "overlay-radial-drawing-toolbox.png", "captureMode": "element" }
+    } } } },
+    "confirmation dialog": { "states": { "open": { "viewports": ["mobile", "tablet", "desktop"], "evidence": {
+      "mobile": { "spec": "e2e/settings-route.states.visual.spec.ts", "snapshot": "settings-danger-confirmation.png", "captureMode": "viewport" },
+      "tablet": { "spec": "e2e/settings-route.states.visual.spec.ts", "snapshot": "settings-danger-confirmation.png", "captureMode": "viewport" },
+      "desktop": { "spec": "e2e/settings-route.states.visual.spec.ts", "snapshot": "settings-danger-confirmation.png", "captureMode": "viewport" }
+    } } } },
+    "toast": { "states": { "transient": { "viewports": ["mobile", "tablet", "desktop"], "exemption": { "kind": "behavioral-only", "reason": "Transient non-blocking feedback is not a stable route baseline.", "source": "frontend/src/components/ui/Primitives.tsx" } } } }
+  },
+  "routes": {
+    "/app/accounts": {"default": {"mobile": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-accounts.png", "captureMode": "viewport"}, "tablet": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-accounts.png", "captureMode": "viewport"}, "desktop": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-accounts.png", "captureMode": "viewport"}}},
+    "/app/economic-calendar": {"default": {"mobile": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-economicCalendar.png", "captureMode": "viewport"}, "tablet": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-economicCalendar.png", "captureMode": "viewport"}, "desktop": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-economicCalendar.png", "captureMode": "viewport"}}},
+    "/app/feedback": {"default": {"mobile": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-feedback.png", "captureMode": "viewport"}, "tablet": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-feedback.png", "captureMode": "viewport"}, "desktop": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-feedback.png", "captureMode": "viewport"}}},
+    "/app/journal/finance": {"default": {"mobile": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-financeTracker.png", "captureMode": "viewport"}, "tablet": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-financeTracker.png", "captureMode": "viewport"}, "desktop": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-financeTracker.png", "captureMode": "viewport"}}},
+    "/app/journal/playbooks": {"default": {"mobile": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-journalPlaybooks.png", "captureMode": "viewport"}, "tablet": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-journalPlaybooks.png", "captureMode": "viewport"}, "desktop": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-journalPlaybooks.png", "captureMode": "viewport"}}},
+    "/app/journal/sessions": {"default": {"mobile": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-journalSessions.png", "captureMode": "viewport"}, "tablet": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-journalSessions.png", "captureMode": "viewport"}, "desktop": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-journalSessions.png", "captureMode": "viewport"}}},
+    "/app/journal/strategies": {"default": {"mobile": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-journalStrategies.png", "captureMode": "viewport"}, "tablet": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-journalStrategies.png", "captureMode": "viewport"}, "desktop": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-journalStrategies.png", "captureMode": "viewport"}}},
+    "/app/playbooks": {"default": {"mobile": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-playbooks.png", "captureMode": "viewport"}, "tablet": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-playbooks.png", "captureMode": "viewport"}, "desktop": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-playbooks.png", "captureMode": "viewport"}}},
+    "/app/position-size": {"default": {"mobile": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-positionSizeCalculator.png", "captureMode": "viewport"}, "tablet": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-positionSizeCalculator.png", "captureMode": "viewport"}, "desktop": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-positionSizeCalculator.png", "captureMode": "viewport"}}},
+    "/app/replay-settings": {"default": {"mobile": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-settings.png", "captureMode": "viewport"}, "tablet": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-settings.png", "captureMode": "viewport"}, "desktop": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-settings.png", "captureMode": "viewport"}}},
+    "/app/results/calendar": {"default": {"mobile": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-dayView.png", "captureMode": "viewport"}, "tablet": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-dayView.png", "captureMode": "viewport"}, "desktop": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-dayView.png", "captureMode": "viewport"}}},
+    "/app/results/notes": {"default": {"mobile": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-notebook.png", "captureMode": "viewport"}, "tablet": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-notebook.png", "captureMode": "viewport"}, "desktop": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-notebook.png", "captureMode": "viewport"}}},
+    "/app/results/overview": {"default": {"mobile": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-dashboard.png", "captureMode": "viewport"}, "tablet": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-dashboard.png", "captureMode": "viewport"}, "desktop": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-dashboard.png", "captureMode": "viewport"}}},
+    "/app/results/trades": {"default": {"mobile": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-tradeView.png", "captureMode": "viewport"}, "tablet": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-tradeView.png", "captureMode": "viewport"}, "desktop": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-tradeView.png", "captureMode": "viewport"}}},
+    "/app/strategies": {"default": {"mobile": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-strategies.png", "captureMode": "viewport"}, "tablet": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-strategies.png", "captureMode": "viewport"}, "desktop": {"spec": "e2e/workspace-routes191.interaction.spec.ts", "snapshot": "workspace-route-strategies.png", "captureMode": "viewport"}}},
+    "/": {
+      "default": {
+        "mobile": { "spec": "e2e/public-checkout48.interaction.spec.ts", "snapshot": "landing-production.png", "captureMode": "full-page" },
+        "tablet": { "spec": "e2e/public-checkout48.interaction.spec.ts", "snapshot": "landing-production.png", "captureMode": "full-page" },
+        "desktop": { "spec": "e2e/public-checkout48.interaction.spec.ts", "snapshot": "landing-production.png", "captureMode": "full-page" }
+      },
+      "availability-pending": {
+        "mobile": { "spec": "e2e/public-critical.states.visual.spec.ts", "snapshot": "landing-cta-pending.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/public-critical.states.visual.spec.ts", "snapshot": "landing-cta-pending.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/public-critical.states.visual.spec.ts", "snapshot": "landing-cta-pending.png", "captureMode": "viewport" }
+      },
+      "beta-open": {
+        "mobile": { "spec": "e2e/public-critical.states.visual.spec.ts", "snapshot": "landing-cta-success.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/public-critical.states.visual.spec.ts", "snapshot": "landing-cta-success.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/public-critical.states.visual.spec.ts", "snapshot": "landing-cta-success.png", "captureMode": "viewport" }
+      },
+      "beta-full": {
+        "mobile": { "spec": "e2e/public-critical.states.visual.spec.ts", "snapshot": "landing-beta-full.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/public-critical.states.visual.spec.ts", "snapshot": "landing-beta-full.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/public-critical.states.visual.spec.ts", "snapshot": "landing-beta-full.png", "captureMode": "viewport" }
+      },
+      "availability-error": {
+        "mobile": { "spec": "e2e/public-critical.states.visual.spec.ts", "snapshot": "landing-cta-error-fallback.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/public-critical.states.visual.spec.ts", "snapshot": "landing-cta-error-fallback.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/public-critical.states.visual.spec.ts", "snapshot": "landing-cta-error-fallback.png", "captureMode": "viewport" }
+      },
+      "mobile-menu": {
+        "mobile": { "spec": "e2e/public-critical.states.visual.spec.ts", "snapshot": "landing-mobile-menu.png", "captureMode": "viewport" }
+      },
+      "pricing-visible": {
+        "mobile": { "spec": "e2e/public-checkout48.interaction.spec.ts", "snapshot": "landing-pricing-visible48.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/public-checkout48.interaction.spec.ts", "snapshot": "landing-pricing-visible48.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/public-checkout48.interaction.spec.ts", "snapshot": "landing-pricing-visible48.png", "captureMode": "viewport" }
+      }
+    },
+    "/pricing": {
+      "default": {
+        "mobile": { "spec": "e2e/public-checkout48.interaction.spec.ts", "snapshot": "pricing-default.png", "captureMode": "full-page" },
+        "tablet": { "spec": "e2e/public-checkout48.interaction.spec.ts", "snapshot": "pricing-default.png", "captureMode": "full-page" },
+        "desktop": { "spec": "e2e/public-checkout48.interaction.spec.ts", "snapshot": "pricing-default.png", "captureMode": "full-page" }
+      },
+      "annual": {
+        "mobile": { "spec": "e2e/public-checkout48.interaction.spec.ts", "snapshot": "pricing-annual.png", "captureMode": "full-page" },
+        "tablet": { "spec": "e2e/public-checkout48.interaction.spec.ts", "snapshot": "pricing-annual.png", "captureMode": "full-page" },
+        "desktop": { "spec": "e2e/public-checkout48.interaction.spec.ts", "snapshot": "pricing-annual.png", "captureMode": "full-page" }
+      },
+      "provider-limited": {
+        "mobile": { "spec": "e2e/public-checkout48.interaction.spec.ts", "snapshot": "pricing-provider-limited.png", "captureMode": "full-page" },
+        "tablet": { "spec": "e2e/public-checkout48.interaction.spec.ts", "snapshot": "pricing-provider-limited.png", "captureMode": "full-page" },
+        "desktop": { "spec": "e2e/public-checkout48.interaction.spec.ts", "snapshot": "pricing-provider-limited.png", "captureMode": "full-page" }
+      },
+      "faq-open": {
+        "mobile": { "spec": "e2e/public-checkout48.interaction.spec.ts", "snapshot": "pricing-faq-open.png", "captureMode": "full-page" },
+        "tablet": { "spec": "e2e/public-checkout48.interaction.spec.ts", "snapshot": "pricing-faq-open.png", "captureMode": "full-page" },
+        "desktop": { "spec": "e2e/public-checkout48.interaction.spec.ts", "snapshot": "pricing-faq-open.png", "captureMode": "full-page" }
+      },
+      "beta": {
+        "mobile": { "spec": "e2e/public-auth.visual.spec.ts", "snapshot": "beta-pricing-pro-exports48.png", "captureMode": "full-page" },
+        "tablet": { "spec": "e2e/public-auth.visual.spec.ts", "snapshot": "beta-pricing-pro-exports48.png", "captureMode": "full-page" },
+        "desktop": { "spec": "e2e/public-auth.visual.spec.ts", "snapshot": "beta-pricing-pro-exports48.png", "captureMode": "full-page" }
+      }
+    },
+    "/privacy": {
+      "default": {
+        "mobile": { "spec": "e2e/public-checkout48.interaction.spec.ts", "snapshot": "public-privacy.png", "captureMode": "full-page" },
+        "tablet": { "spec": "e2e/public-checkout48.interaction.spec.ts", "snapshot": "public-privacy.png", "captureMode": "full-page" },
+        "desktop": { "spec": "e2e/public-checkout48.interaction.spec.ts", "snapshot": "public-privacy.png", "captureMode": "full-page" }
+      }
+    },
+    "/terms": {
+      "default": {
+        "mobile": { "spec": "e2e/public-checkout48.interaction.spec.ts", "snapshot": "public-terms.png", "captureMode": "full-page" },
+        "tablet": { "spec": "e2e/public-checkout48.interaction.spec.ts", "snapshot": "public-terms.png", "captureMode": "full-page" },
+        "desktop": { "spec": "e2e/public-checkout48.interaction.spec.ts", "snapshot": "public-terms.png", "captureMode": "full-page" }
+      }
+    },
+    "/account": {
+      "unpaid": {
+        "mobile": { "spec": "e2e/public-access47.interaction.spec.ts", "snapshot": "account-unpaid.png", "captureMode": "full-page" },
+        "tablet": { "spec": "e2e/public-access47.interaction.spec.ts", "snapshot": "account-unpaid.png", "captureMode": "full-page" },
+        "desktop": { "spec": "e2e/public-access47.interaction.spec.ts", "snapshot": "account-unpaid.png", "captureMode": "full-page" }
+      },
+      "paid": {
+        "mobile": { "spec": "e2e/public-access47.interaction.spec.ts", "snapshot": "account-paid.png", "captureMode": "full-page" },
+        "tablet": { "spec": "e2e/public-access47.interaction.spec.ts", "snapshot": "account-paid.png", "captureMode": "full-page" },
+        "desktop": { "spec": "e2e/public-access47.interaction.spec.ts", "snapshot": "account-paid.png", "captureMode": "full-page" }
+      },
+      "billing-error": {
+        "mobile": { "spec": "e2e/public-access47.interaction.spec.ts", "snapshot": "account-billing-error.png", "captureMode": "full-page" },
+        "tablet": { "spec": "e2e/public-access47.interaction.spec.ts", "snapshot": "account-billing-error.png", "captureMode": "full-page" },
+        "desktop": { "spec": "e2e/public-access47.interaction.spec.ts", "snapshot": "account-billing-error.png", "captureMode": "full-page" }
+      }
+    },
+    "/auth/signin": {
+      "signin": {
+        "mobile": { "spec": "e2e/public-auth.visual.spec.ts", "snapshot": "signin.png", "captureMode": "full-page" },
+        "tablet": { "spec": "e2e/public-auth.visual.spec.ts", "snapshot": "signin.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/public-auth.visual.spec.ts", "snapshot": "signin.png", "captureMode": "viewport" }
+      },
+      "waitlist": {
+        "mobile": { "spec": "e2e/public-auth.visual.spec.ts", "snapshot": "waitlist.png", "captureMode": "full-page" },
+        "tablet": { "spec": "e2e/public-auth.visual.spec.ts", "snapshot": "waitlist.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/public-auth.visual.spec.ts", "snapshot": "waitlist.png", "captureMode": "viewport" }
+      },
+      "capacity": {
+        "mobile": { "spec": "e2e/auth-gateway.states.visual.spec.ts", "snapshot": "auth-capacity.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/auth-gateway.states.visual.spec.ts", "snapshot": "auth-capacity.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/auth-gateway.states.visual.spec.ts", "snapshot": "auth-capacity.png", "captureMode": "viewport" }
+      },
+      "expired": {
+        "mobile": { "spec": "e2e/public-auth.visual.spec.ts", "snapshot": "auth-error-expired.png", "captureMode": "full-page" },
+        "tablet": { "spec": "e2e/public-auth.visual.spec.ts", "snapshot": "auth-error-expired.png", "captureMode": "full-page" },
+        "desktop": { "spec": "e2e/public-auth.visual.spec.ts", "snapshot": "auth-error-expired.png", "captureMode": "viewport" }
+      },
+      "denied": {
+        "mobile": { "spec": "e2e/public-auth.visual.spec.ts", "snapshot": "auth-error-denied.png", "captureMode": "full-page" },
+        "tablet": { "spec": "e2e/public-auth.visual.spec.ts", "snapshot": "auth-error-denied.png", "captureMode": "full-page" },
+        "desktop": { "spec": "e2e/public-auth.visual.spec.ts", "snapshot": "auth-error-denied.png", "captureMode": "viewport" }
+      },
+      "cancelled": {
+        "mobile": { "spec": "e2e/public-auth.visual.spec.ts", "snapshot": "auth-error-cancelled.png", "captureMode": "full-page" },
+        "tablet": { "spec": "e2e/public-auth.visual.spec.ts", "snapshot": "auth-error-cancelled.png", "captureMode": "full-page" },
+        "desktop": { "spec": "e2e/public-auth.visual.spec.ts", "snapshot": "auth-error-cancelled.png", "captureMode": "viewport" }
+      },
+      "retryable": {
+        "mobile": { "spec": "e2e/public-auth.visual.spec.ts", "snapshot": "auth-error-retryable.png", "captureMode": "full-page" },
+        "tablet": { "spec": "e2e/public-auth.visual.spec.ts", "snapshot": "auth-error-retryable.png", "captureMode": "full-page" },
+        "desktop": { "spec": "e2e/public-auth.visual.spec.ts", "snapshot": "auth-error-retryable.png", "captureMode": "viewport" }
+      },
+      "dev-bypass-error": {
+        "mobile": { "spec": "e2e/public-critical.states.visual.spec.ts", "snapshot": "auth-signin-dev-bypass-error.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/public-critical.states.visual.spec.ts", "snapshot": "auth-signin-dev-bypass-error.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/public-critical.states.visual.spec.ts", "snapshot": "auth-signin-dev-bypass-error.png", "captureMode": "viewport" }
+      }
+    },
+    "/auth/callback/google": {
+      "exchanging": {
+        "mobile": { "spec": "e2e/public-auth.visual.spec.ts", "snapshot": "auth-callback.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/public-auth.visual.spec.ts", "snapshot": "auth-callback.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/public-auth.visual.spec.ts", "snapshot": "auth-callback.png", "captureMode": "viewport" }
+      },
+      "success": {
+        "mobile": { "spec": "e2e/auth-gateway.states.visual.spec.ts", "snapshot": "auth-callback-success.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/auth-gateway.states.visual.spec.ts", "snapshot": "auth-callback-success.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/auth-gateway.states.visual.spec.ts", "snapshot": "auth-callback-success.png", "captureMode": "viewport" }
+      },
+      "failure": {
+        "mobile": { "spec": "e2e/auth-gateway.states.visual.spec.ts", "snapshot": "auth-callback-failure.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/auth-gateway.states.visual.spec.ts", "snapshot": "auth-callback-failure.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/auth-gateway.states.visual.spec.ts", "snapshot": "auth-callback-failure.png", "captureMode": "viewport" }
+      }
+    },
+    "/shared": {
+      "available": {
+        "mobile": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "shared-ready.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "shared-ready.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "shared-ready.png", "captureMode": "viewport" }
+      },
+      "loading": {
+        "mobile": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "shared-loading.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "shared-loading.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "shared-loading.png", "captureMode": "viewport" }
+      },
+      "expired": {
+        "mobile": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "shared-expired.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "shared-expired.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "shared-expired.png", "captureMode": "viewport" }
+      },
+      "revoked": {
+        "mobile": { "spec": "e2e/shared-workspace.states.visual.spec.ts", "snapshot": "shared-revoked.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/shared-workspace.states.visual.spec.ts", "snapshot": "shared-revoked.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/shared-workspace.states.visual.spec.ts", "snapshot": "shared-revoked.png", "captureMode": "viewport" }
+      },
+      "permission-denied": {
+        "mobile": { "spec": "e2e/shared-workspace.states.visual.spec.ts", "snapshot": "shared-forbidden.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/shared-workspace.states.visual.spec.ts", "snapshot": "shared-forbidden.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/shared-workspace.states.visual.spec.ts", "snapshot": "shared-forbidden.png", "captureMode": "viewport" }
+      },
+      "error": {
+        "mobile": { "spec": "e2e/shared-workspace.states.visual.spec.ts", "snapshot": "shared-transport-error.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/shared-workspace.states.visual.spec.ts", "snapshot": "shared-transport-error.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/shared-workspace.states.visual.spec.ts", "snapshot": "shared-transport-error.png", "captureMode": "viewport" }
+      },
+      "open-as-copy": {
+        "mobile": { "spec": "e2e/shared-workspace.states.visual.spec.ts", "snapshot": "shared-open-as-copy-error.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/shared-workspace.states.visual.spec.ts", "snapshot": "shared-open-as-copy-error.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/shared-workspace.states.visual.spec.ts", "snapshot": "shared-open-as-copy-error.png", "captureMode": "viewport" }
+      }
+    },
+    "*": {
+      "not-found": {
+        "mobile": { "spec": "e2e/public-auth.visual.spec.ts", "snapshot": "not-found.png", "captureMode": "full-page" },
+        "tablet": { "spec": "e2e/public-auth.visual.spec.ts", "snapshot": "not-found.png", "captureMode": "full-page" },
+        "desktop": { "spec": "e2e/public-auth.visual.spec.ts", "snapshot": "not-found.png", "captureMode": "full-page" }
+      }
+    },
+    "/app": {
+      "recent": {
+        "mobile": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "gateway.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "gateway.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "gateway.png", "captureMode": "viewport" }
+      },
+      "empty": {
+        "mobile": { "spec": "e2e/auth-gateway.states.visual.spec.ts", "snapshot": "gateway-empty.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/auth-gateway.states.visual.spec.ts", "snapshot": "gateway-empty.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/auth-gateway.states.visual.spec.ts", "snapshot": "gateway-empty.png", "captureMode": "viewport" }
+      },
+      "loading": {
+        "mobile": { "spec": "e2e/auth-gateway.states.visual.spec.ts", "snapshot": "gateway-loading.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/auth-gateway.states.visual.spec.ts", "snapshot": "gateway-loading.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/auth-gateway.states.visual.spec.ts", "snapshot": "gateway-loading.png", "captureMode": "viewport" }
+      },
+      "sample-data": {
+        "mobile": { "spec": "e2e/auth-gateway.states.visual.spec.ts", "snapshot": "gateway-sample-data.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/auth-gateway.states.visual.spec.ts", "snapshot": "gateway-sample-data.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/auth-gateway.states.visual.spec.ts", "snapshot": "gateway-sample-data.png", "captureMode": "viewport" }
+      },
+      "error": {
+        "mobile": { "spec": "e2e/auth-gateway.states.visual.spec.ts", "snapshot": "gateway-error.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/auth-gateway.states.visual.spec.ts", "snapshot": "gateway-error.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/auth-gateway.states.visual.spec.ts", "snapshot": "gateway-error.png", "captureMode": "viewport" }
+      }
+    },
+    "/app/live": {
+      "empty": {
+        "mobile": { "spec": "e2e/live-tail.states.visual.spec.ts", "snapshot": "live-empty.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/live-tail.states.visual.spec.ts", "snapshot": "live-empty.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/live-tail.states.visual.spec.ts", "snapshot": "live-empty.png", "captureMode": "viewport" },
+        "tradingDesktop": { "spec": "e2e/live-tail.states.visual.spec.ts", "snapshot": "live-empty.png", "captureMode": "viewport" }
+      },
+      "skeleton": {
+        "mobile": { "spec": "e2e/live-tail.states.visual.spec.ts", "snapshot": "live-skeleton.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/live-tail.states.visual.spec.ts", "snapshot": "live-skeleton.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/live-tail.states.visual.spec.ts", "snapshot": "live-skeleton.png", "captureMode": "viewport" },
+        "tradingDesktop": { "spec": "e2e/live-tail.states.visual.spec.ts", "snapshot": "live-skeleton.png", "captureMode": "viewport" }
+      },
+      "connecting": {
+        "mobile": { "spec": "e2e/live-feed.states.visual.spec.ts", "snapshot": "live-connecting.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/live-feed.states.visual.spec.ts", "snapshot": "live-connecting.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/live-feed.states.visual.spec.ts", "snapshot": "live-connecting.png", "captureMode": "viewport" },
+        "tradingDesktop": { "spec": "e2e/live-feed.states.visual.spec.ts", "snapshot": "live-connecting.png", "captureMode": "viewport" }
+      },
+      "delayed": {
+        "mobile": { "spec": "e2e/live-feed.states.visual.spec.ts", "snapshot": "live-delayed.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/live-feed.states.visual.spec.ts", "snapshot": "live-delayed.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/live-feed.states.visual.spec.ts", "snapshot": "live-delayed.png", "captureMode": "viewport" },
+        "tradingDesktop": { "spec": "e2e/live-feed.states.visual.spec.ts", "snapshot": "live-delayed.png", "captureMode": "viewport" }
+      },
+      "stale": {
+        "mobile": { "spec": "e2e/live-feed.states.visual.spec.ts", "snapshot": "live-stale.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/live-feed.states.visual.spec.ts", "snapshot": "live-stale.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/live-feed.states.visual.spec.ts", "snapshot": "live-stale.png", "captureMode": "viewport" },
+        "tradingDesktop": { "spec": "e2e/live-feed.states.visual.spec.ts", "snapshot": "live-stale.png", "captureMode": "viewport" }
+      },
+      "offline": {
+        "mobile": { "spec": "e2e/live-feed.states.visual.spec.ts", "snapshot": "live-offline.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/live-feed.states.visual.spec.ts", "snapshot": "live-offline.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/live-feed.states.visual.spec.ts", "snapshot": "live-offline.png", "captureMode": "viewport" },
+        "tradingDesktop": { "spec": "e2e/live-feed.states.visual.spec.ts", "snapshot": "live-offline.png", "captureMode": "viewport" }
+      },
+      "unsupported": {
+        "mobile": { "spec": "e2e/live-feed.states.visual.spec.ts", "snapshot": "live-unsupported.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/live-feed.states.visual.spec.ts", "snapshot": "live-unsupported.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/live-feed.states.visual.spec.ts", "snapshot": "live-unsupported.png", "captureMode": "viewport" },
+        "tradingDesktop": { "spec": "e2e/live-feed.states.visual.spec.ts", "snapshot": "live-unsupported.png", "captureMode": "viewport" }
+      },
+      "one-pane": {
+        "mobile": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "chart-compact.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "chart-compact.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "chart-compact.png", "captureMode": "viewport" },
+        "tradingDesktop": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "chart-compact.png", "captureMode": "viewport" }
+      },
+      "live": {
+        "mobile": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "chart-compact.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "chart-compact.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "chart-compact.png", "captureMode": "viewport" },
+        "tradingDesktop": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "chart-compact.png", "captureMode": "viewport" }
+      },
+      "fullscreen": {
+        "mobile": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "chart-fullscreen.png", "captureMode": "element" },
+        "tablet": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "chart-fullscreen.png", "captureMode": "element" },
+        "desktop": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "chart-fullscreen.png", "captureMode": "element" },
+        "tradingDesktop": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "chart-fullscreen.png", "captureMode": "element" }
+      },
+      "two-pane": {
+        "mobile": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "chart-2-pane.png", "captureMode": "element" },
+        "tablet": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "chart-2-pane.png", "captureMode": "element" },
+        "desktop": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "chart-2-pane.png", "captureMode": "element" },
+        "tradingDesktop": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "chart-2-pane.png", "captureMode": "element" }
+      },
+      "four-pane": {
+        "mobile": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "chart-4-pane.png", "captureMode": "element" },
+        "tablet": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "chart-4-pane.png", "captureMode": "element" },
+        "desktop": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "chart-4-pane.png", "captureMode": "element" },
+        "tradingDesktop": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "chart-4-pane.png", "captureMode": "element" }
+      },
+      "sixteen-pane": {
+        "mobile": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "chart-16-pane.png", "captureMode": "element" },
+        "tablet": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "chart-16-pane.png", "captureMode": "element" },
+        "desktop": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "chart-16-pane.png", "captureMode": "element" },
+        "tradingDesktop": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "chart-16-pane.png", "captureMode": "element" }
+      }
+    },
+    "/app/replay": {
+      "loading": {
+        "mobile": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "replay-loading.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "replay-loading.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "replay-loading.png", "captureMode": "viewport" },
+        "tradingDesktop": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "replay-loading.png", "captureMode": "viewport" }
+      },
+      "paused": {
+        "mobile": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "replay.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "replay.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "replay.png", "captureMode": "viewport" },
+        "tradingDesktop": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "replay.png", "captureMode": "viewport" }
+      },
+      "playing": {
+        "mobile": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "replay-playing.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "replay-playing.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "replay-playing.png", "captureMode": "viewport" },
+        "tradingDesktop": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "replay-playing.png", "captureMode": "viewport" }
+      },
+      "order-open": {
+        "mobile": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "replay-order-open.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "replay-order-open.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "replay-order-open.png", "captureMode": "viewport" },
+        "tradingDesktop": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "replay-order-open.png", "captureMode": "viewport" }
+      },
+      "trade-selected": {
+        "mobile": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "replay-trade-selected.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "replay-trade-selected.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "replay-trade-selected.png", "captureMode": "viewport" },
+        "tradingDesktop": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "replay-trade-selected.png", "captureMode": "viewport" }
+      },
+      "complete": {
+        "mobile": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "replay-complete.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "replay-complete.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "replay-complete.png", "captureMode": "viewport" },
+        "tradingDesktop": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "replay-complete.png", "captureMode": "viewport" }
+      },
+      "error": {
+        "mobile": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "replay-save-error.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "replay-save-error.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "replay-save-error.png", "captureMode": "viewport" },
+        "tradingDesktop": { "spec": "e2e/replay.states.visual.spec.ts", "snapshot": "replay-save-error.png", "captureMode": "viewport" }
+      }
+    },
+    "/app/order-flow": {
+      "loading": {
+        "mobile": { "spec": "e2e/order-flow.states.visual.spec.ts", "snapshot": "order-flow-loading.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/order-flow.states.visual.spec.ts", "snapshot": "order-flow-loading.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/order-flow.states.visual.spec.ts", "snapshot": "order-flow-loading.png", "captureMode": "viewport" },
+        "tradingDesktop": { "spec": "e2e/order-flow.states.visual.spec.ts", "snapshot": "order-flow-loading.png", "captureMode": "viewport" }
+      },
+      "available": {
+        "mobile": { "spec": "e2e/order-flow.states.visual.spec.ts", "snapshot": "order-flow-available.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/order-flow.states.visual.spec.ts", "snapshot": "order-flow-available.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/order-flow.states.visual.spec.ts", "snapshot": "order-flow-available.png", "captureMode": "viewport" },
+        "tradingDesktop": { "spec": "e2e/order-flow.states.visual.spec.ts", "snapshot": "order-flow-available.png", "captureMode": "viewport" }
+      },
+      "stale": {
+        "mobile": { "spec": "e2e/order-flow.states.visual.spec.ts", "snapshot": "order-flow-stale.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/order-flow.states.visual.spec.ts", "snapshot": "order-flow-stale.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/order-flow.states.visual.spec.ts", "snapshot": "order-flow-stale.png", "captureMode": "viewport" },
+        "tradingDesktop": { "spec": "e2e/order-flow.states.visual.spec.ts", "snapshot": "order-flow-stale.png", "captureMode": "viewport" }
+      },
+      "unsupported": {
+        "mobile": { "spec": "e2e/order-flow.states.visual.spec.ts", "snapshot": "order-flow-unsupported.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/order-flow.states.visual.spec.ts", "snapshot": "order-flow-unsupported.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/order-flow.states.visual.spec.ts", "snapshot": "order-flow-unsupported.png", "captureMode": "viewport" },
+        "tradingDesktop": { "spec": "e2e/order-flow.states.visual.spec.ts", "snapshot": "order-flow-unsupported.png", "captureMode": "viewport" }
+      },
+      "error": {
+        "mobile": { "spec": "e2e/order-flow.states.visual.spec.ts", "snapshot": "order-flow-error.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/order-flow.states.visual.spec.ts", "snapshot": "order-flow-error.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/order-flow.states.visual.spec.ts", "snapshot": "order-flow-error.png", "captureMode": "viewport" },
+        "tradingDesktop": { "spec": "e2e/order-flow.states.visual.spec.ts", "snapshot": "order-flow-error.png", "captureMode": "viewport" }
+      }
+    },
+    "/app/journal/dashboard": {
+      "loading": {
+        "mobile": { "spec": "e2e/journal-dashboard-accounts.states.visual.spec.ts", "snapshot": "journal-dashboard-loading.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-dashboard-accounts.states.visual.spec.ts", "snapshot": "journal-dashboard-loading.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-dashboard-accounts.states.visual.spec.ts", "snapshot": "journal-dashboard-loading.png", "captureMode": "viewport" }
+      },
+      "populated": {
+        "mobile": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "journal-dashboard.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "journal-dashboard.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "journal-dashboard.png", "captureMode": "viewport" }
+      },
+      "empty": {
+        "mobile": { "spec": "e2e/journal-critical.states.visual.spec.ts", "snapshot": "journal-empty-onboarding.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-critical.states.visual.spec.ts", "snapshot": "journal-empty-onboarding.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-critical.states.visual.spec.ts", "snapshot": "journal-empty-onboarding.png", "captureMode": "viewport" }
+      },
+      "partial": {
+        "mobile": { "spec": "e2e/journal-dashboard-accounts.states.visual.spec.ts", "snapshot": "journal-dashboard-partial.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-dashboard-accounts.states.visual.spec.ts", "snapshot": "journal-dashboard-partial.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-dashboard-accounts.states.visual.spec.ts", "snapshot": "journal-dashboard-partial.png", "captureMode": "viewport" }
+      },
+      "mixed-currency": {
+        "mobile": { "spec": "e2e/journal-dashboard-accounts.states.visual.spec.ts", "snapshot": "journal-dashboard-mixed-currency.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-dashboard-accounts.states.visual.spec.ts", "snapshot": "journal-dashboard-mixed-currency.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-dashboard-accounts.states.visual.spec.ts", "snapshot": "journal-dashboard-mixed-currency.png", "captureMode": "viewport" }
+      },
+      "error": {
+        "mobile": { "spec": "e2e/journal-dashboard-accounts.states.visual.spec.ts", "snapshot": "journal-dashboard-error.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-dashboard-accounts.states.visual.spec.ts", "snapshot": "journal-dashboard-error.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-dashboard-accounts.states.visual.spec.ts", "snapshot": "journal-dashboard-error.png", "captureMode": "viewport" }
+      }
+    },
+    "/app/journal/accounts": {
+      "connected": {
+        "mobile": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "journal-accounts.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "journal-accounts.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "journal-accounts.png", "captureMode": "viewport" }
+      },
+      "empty": {
+        "mobile": { "spec": "e2e/journal-dashboard-accounts.states.visual.spec.ts", "snapshot": "journal-accounts-empty.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-dashboard-accounts.states.visual.spec.ts", "snapshot": "journal-accounts-empty.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-dashboard-accounts.states.visual.spec.ts", "snapshot": "journal-accounts-empty.png", "captureMode": "viewport" }
+      },
+      "syncing": {
+        "mobile": { "spec": "e2e/journal-dashboard-accounts.states.visual.spec.ts", "snapshot": "journal-accounts-syncing.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-dashboard-accounts.states.visual.spec.ts", "snapshot": "journal-accounts-syncing.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-dashboard-accounts.states.visual.spec.ts", "snapshot": "journal-accounts-syncing.png", "captureMode": "viewport" }
+      },
+      "provider-error": {
+        "mobile": { "spec": "e2e/journal-dashboard-accounts.states.visual.spec.ts", "snapshot": "journal-accounts-provider-error.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-dashboard-accounts.states.visual.spec.ts", "snapshot": "journal-accounts-provider-error.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-dashboard-accounts.states.visual.spec.ts", "snapshot": "journal-accounts-provider-error.png", "captureMode": "viewport" }
+      },
+      "comparison": {
+        "mobile": { "spec": "e2e/journal-dashboard-accounts.states.visual.spec.ts", "snapshot": "journal-accounts-comparison.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-dashboard-accounts.states.visual.spec.ts", "snapshot": "journal-accounts-comparison.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-dashboard-accounts.states.visual.spec.ts", "snapshot": "journal-accounts-comparison.png", "captureMode": "viewport" }
+      }
+    },
+    "/app/journal/trades": {
+      "loading": {
+        "mobile": { "spec": "e2e/journal-trades.states.visual.spec.ts", "snapshot": "journal-trades-loading.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-trades.states.visual.spec.ts", "snapshot": "journal-trades-loading.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-trades.states.visual.spec.ts", "snapshot": "journal-trades-loading.png", "captureMode": "viewport" }
+      },
+      "empty": {
+        "mobile": { "spec": "e2e/journal-trades.states.visual.spec.ts", "snapshot": "journal-trades-empty.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-trades.states.visual.spec.ts", "snapshot": "journal-trades-empty.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-trades.states.visual.spec.ts", "snapshot": "journal-trades-empty.png", "captureMode": "viewport" }
+      },
+      "populated": {
+        "mobile": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "journal-trades.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "journal-trades.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "journal-trades.png", "captureMode": "viewport" }
+      },
+      "filtered": {
+        "mobile": { "spec": "e2e/journal-critical.states.visual.spec.ts", "snapshot": "journal-filtered-empty.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-critical.states.visual.spec.ts", "snapshot": "journal-filtered-empty.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-critical.states.visual.spec.ts", "snapshot": "journal-filtered-empty.png", "captureMode": "viewport" }
+      },
+      "review-drawer": {
+        "mobile": { "spec": "e2e/journal-critical.states.visual.spec.ts", "snapshot": "journal-review-drawer.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-critical.states.visual.spec.ts", "snapshot": "journal-review-drawer.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-critical.states.visual.spec.ts", "snapshot": "journal-review-drawer.png", "captureMode": "viewport" }
+      },
+      "add-trade": {
+        "mobile": { "spec": "e2e/journal-trades.states.visual.spec.ts", "snapshot": "journal-trades-add-trade.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-trades.states.visual.spec.ts", "snapshot": "journal-trades-add-trade.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-trades.states.visual.spec.ts", "snapshot": "journal-trades-add-trade.png", "captureMode": "viewport" }
+      },
+      "import": {
+        "mobile": { "spec": "e2e/journal-trades.states.visual.spec.ts", "snapshot": "journal-trades-import.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-trades.states.visual.spec.ts", "snapshot": "journal-trades-import.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-trades.states.visual.spec.ts", "snapshot": "journal-trades-import.png", "captureMode": "viewport" }
+      },
+      "error": {
+        "mobile": { "spec": "e2e/journal-trades.states.visual.spec.ts", "snapshot": "journal-trades-error.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-trades.states.visual.spec.ts", "snapshot": "journal-trades-error.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-trades.states.visual.spec.ts", "snapshot": "journal-trades-error.png", "captureMode": "viewport" }
+      }
+    },
+    "/app/journal/analytics": {
+      "empty": {
+        "mobile": { "spec": "e2e/journal-analytics.states.visual.spec.ts", "snapshot": "journal-analytics-empty.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-analytics.states.visual.spec.ts", "snapshot": "journal-analytics-empty.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-analytics.states.visual.spec.ts", "snapshot": "journal-analytics-empty.png", "captureMode": "viewport" }
+      },
+      "low-sample": {
+        "mobile": { "spec": "e2e/journal-analytics.states.visual.spec.ts", "snapshot": "journal-analytics-low-sample.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-analytics.states.visual.spec.ts", "snapshot": "journal-analytics-low-sample.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-analytics.states.visual.spec.ts", "snapshot": "journal-analytics-low-sample.png", "captureMode": "viewport" }
+      },
+      "populated": {
+        "mobile": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "journal-analytics.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "journal-analytics.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "journal-analytics.png", "captureMode": "viewport" }
+      },
+      "segment-selected": {
+        "mobile": { "spec": "e2e/journal-analytics.states.visual.spec.ts", "snapshot": "journal-analytics-segment-selected.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-analytics.states.visual.spec.ts", "snapshot": "journal-analytics-segment-selected.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-analytics.states.visual.spec.ts", "snapshot": "journal-analytics-segment-selected.png", "captureMode": "viewport" }
+      },
+      "mixed-currency": {
+        "mobile": { "spec": "e2e/journal-analytics.states.visual.spec.ts", "snapshot": "journal-analytics-mixed-currency.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-analytics.states.visual.spec.ts", "snapshot": "journal-analytics-mixed-currency.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-analytics.states.visual.spec.ts", "snapshot": "journal-analytics-mixed-currency.png", "captureMode": "viewport" }
+      }
+    },
+    "/app/journal/notes": {
+      "empty": {
+        "mobile": { "spec": "e2e/journal-notes.states.visual.spec.ts", "snapshot": "journal-notes-empty.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-notes.states.visual.spec.ts", "snapshot": "journal-notes-empty.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-notes.states.visual.spec.ts", "snapshot": "journal-notes-empty.png", "captureMode": "viewport" }
+      },
+      "daily-note": {
+        "mobile": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "journal-notes.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "journal-notes.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "journal-notes.png", "captureMode": "viewport" }
+      },
+      "trade-note": {
+        "mobile": { "spec": "e2e/journal-notes.states.visual.spec.ts", "snapshot": "journal-notes-trade-note.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-notes.states.visual.spec.ts", "snapshot": "journal-notes-trade-note.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-notes.states.visual.spec.ts", "snapshot": "journal-notes-trade-note.png", "captureMode": "viewport" }
+      },
+      "search-results": {
+        "mobile": { "spec": "e2e/journal-notes.states.visual.spec.ts", "snapshot": "journal-notes-search-results.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-notes.states.visual.spec.ts", "snapshot": "journal-notes-search-results.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-notes.states.visual.spec.ts", "snapshot": "journal-notes-search-results.png", "captureMode": "viewport" }
+      }
+    },
+    "/app/journal/calendar": {
+      "dashboard": {
+        "mobile": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "journal-calendar.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "journal-calendar.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "journal-calendar.png", "captureMode": "viewport" }
+      }
+    },
+    "/app/journal/reports": {
+      "empty": {
+        "mobile": { "spec": "e2e/journal-analytics.states.visual.spec.ts", "snapshot": "journal-reports-empty.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-analytics.states.visual.spec.ts", "snapshot": "journal-reports-empty.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-analytics.states.visual.spec.ts", "snapshot": "journal-reports-empty.png", "captureMode": "viewport" }
+      },
+      "low-sample": {
+        "mobile": { "spec": "e2e/journal-analytics.states.visual.spec.ts", "snapshot": "journal-reports-low-sample.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-analytics.states.visual.spec.ts", "snapshot": "journal-reports-low-sample.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-analytics.states.visual.spec.ts", "snapshot": "journal-reports-low-sample.png", "captureMode": "viewport" }
+      },
+      "populated": {
+        "mobile": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "journal-reports.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "journal-reports.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "journal-reports.png", "captureMode": "viewport" }
+      },
+      "filtered": {
+        "mobile": { "spec": "e2e/journal-analytics.states.visual.spec.ts", "snapshot": "journal-reports-filtered.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-analytics.states.visual.spec.ts", "snapshot": "journal-reports-filtered.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-analytics.states.visual.spec.ts", "snapshot": "journal-reports-filtered.png", "captureMode": "viewport" }
+      },
+      "segment-selected": {
+        "mobile": { "spec": "e2e/journal-analytics.states.visual.spec.ts", "snapshot": "journal-reports-segment-selected.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-analytics.states.visual.spec.ts", "snapshot": "journal-reports-segment-selected.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-analytics.states.visual.spec.ts", "snapshot": "journal-reports-segment-selected.png", "captureMode": "viewport" }
+      },
+      "drill-down": {
+        "mobile": { "spec": "e2e/journal-analytics.states.visual.spec.ts", "snapshot": "journal-reports-drill-down.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-analytics.states.visual.spec.ts", "snapshot": "journal-reports-drill-down.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-analytics.states.visual.spec.ts", "snapshot": "journal-reports-drill-down.png", "captureMode": "viewport" }
+      }
+    },
+    "/app/journal/settings": {
+      "default": {
+        "mobile": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "journal-settings.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "journal-settings.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "journal-settings.png", "captureMode": "viewport" }
+      },
+      "dirty": {
+        "mobile": { "spec": "e2e/journal-settings.states.visual.spec.ts", "snapshot": "journal-settings-dirty.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-settings.states.visual.spec.ts", "snapshot": "journal-settings-dirty.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-settings.states.visual.spec.ts", "snapshot": "journal-settings-dirty.png", "captureMode": "viewport" }
+      },
+      "saving": {
+        "mobile": { "spec": "e2e/journal-settings.states.visual.spec.ts", "snapshot": "journal-settings-saving.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-settings.states.visual.spec.ts", "snapshot": "journal-settings-saving.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-settings.states.visual.spec.ts", "snapshot": "journal-settings-saving.png", "captureMode": "viewport" }
+      },
+      "saved": {
+        "mobile": { "spec": "e2e/journal-settings.states.visual.spec.ts", "snapshot": "journal-settings-saved.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-settings.states.visual.spec.ts", "snapshot": "journal-settings-saved.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-settings.states.visual.spec.ts", "snapshot": "journal-settings-saved.png", "captureMode": "viewport" }
+      },
+      "validation-error": {
+        "mobile": { "spec": "e2e/journal-settings.states.visual.spec.ts", "snapshot": "journal-settings-validation-error.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/journal-settings.states.visual.spec.ts", "snapshot": "journal-settings-validation-error.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/journal-settings.states.visual.spec.ts", "snapshot": "journal-settings-validation-error.png", "captureMode": "viewport" }
+      }
+    },
+    "/app/reports": {
+      "loading": {
+        "mobile": { "spec": "e2e/reports.states.visual.spec.ts", "snapshot": "reports-loading.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/reports.states.visual.spec.ts", "snapshot": "reports-loading.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/reports.states.visual.spec.ts", "snapshot": "reports-loading.png", "captureMode": "viewport" }
+      },
+      "empty": {
+        "mobile": { "spec": "e2e/reports.states.visual.spec.ts", "snapshot": "reports-empty.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/reports.states.visual.spec.ts", "snapshot": "reports-empty.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/reports.states.visual.spec.ts", "snapshot": "reports-empty.png", "captureMode": "viewport" }
+      },
+      "populated": {
+        "mobile": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "reports.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "reports.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "reports.png", "captureMode": "viewport" }
+      },
+      "filtered": {
+        "mobile": { "spec": "e2e/reports.states.visual.spec.ts", "snapshot": "reports-filtered.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/reports.states.visual.spec.ts", "snapshot": "reports-filtered.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/reports.states.visual.spec.ts", "snapshot": "reports-filtered.png", "captureMode": "viewport" }
+      },
+      "trade-selected": {
+        "mobile": { "spec": "e2e/reports.states.visual.spec.ts", "snapshot": "reports-selected-trade.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/reports.states.visual.spec.ts", "snapshot": "reports-selected-trade.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/reports.states.visual.spec.ts", "snapshot": "reports-selected-trade.png", "captureMode": "viewport" }
+      },
+      "error": {
+        "mobile": { "spec": "e2e/reports.states.visual.spec.ts", "snapshot": "reports-error.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/reports.states.visual.spec.ts", "snapshot": "reports-error.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/reports.states.visual.spec.ts", "snapshot": "reports-error.png", "captureMode": "viewport" }
+      }
+    },
+    "/app/quant": {
+      "unavailable": {
+        "mobile": { "spec": "e2e/quant.states.visual.spec.ts", "snapshot": "quant-unavailable.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/quant.states.visual.spec.ts", "snapshot": "quant-unavailable.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/quant.states.visual.spec.ts", "snapshot": "quant-unavailable.png", "captureMode": "viewport" }
+      },
+      "empty": {
+        "mobile": { "spec": "e2e/quant.states.visual.spec.ts", "snapshot": "quant-empty.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/quant.states.visual.spec.ts", "snapshot": "quant-empty.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/quant.states.visual.spec.ts", "snapshot": "quant-empty.png", "captureMode": "viewport" }
+      },
+      "streaming": {
+        "mobile": { "spec": "e2e/quant.states.visual.spec.ts", "snapshot": "quant-streaming.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/quant.states.visual.spec.ts", "snapshot": "quant-streaming.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/quant.states.visual.spec.ts", "snapshot": "quant-streaming.png", "captureMode": "viewport" }
+      },
+      "cancelled": {
+        "mobile": { "spec": "e2e/quant.states.visual.spec.ts", "snapshot": "quant-cancelled.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/quant.states.visual.spec.ts", "snapshot": "quant-cancelled.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/quant.states.visual.spec.ts", "snapshot": "quant-cancelled.png", "captureMode": "viewport" }
+      },
+      "error": {
+        "mobile": { "spec": "e2e/quant.states.visual.spec.ts", "snapshot": "quant-error.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/quant.states.visual.spec.ts", "snapshot": "quant-error.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/quant.states.visual.spec.ts", "snapshot": "quant-error.png", "captureMode": "viewport" }
+      },
+      "retrying": {
+        "mobile": { "spec": "e2e/quant.states.visual.spec.ts", "snapshot": "quant-retrying.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/quant.states.visual.spec.ts", "snapshot": "quant-retrying.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/quant.states.visual.spec.ts", "snapshot": "quant-retrying.png", "captureMode": "viewport" }
+      },
+      "artifact": {
+        "mobile": { "spec": "e2e/quant.states.visual.spec.ts", "snapshot": "quant-artifact.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/quant.states.visual.spec.ts", "snapshot": "quant-artifact.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/quant.states.visual.spec.ts", "snapshot": "quant-artifact.png", "captureMode": "viewport" }
+      }
+    },
+    "/app/settings/:category": {
+      "default": {
+        "mobile": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "settings.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "settings.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/protected-workspace.quality.spec.ts", "snapshot": "settings.png", "captureMode": "viewport" }
+      },
+      "loading": {
+        "mobile": { "spec": "e2e/settings-route.states.visual.spec.ts", "snapshot": "settings-loading.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/settings-route.states.visual.spec.ts", "snapshot": "settings-loading.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/settings-route.states.visual.spec.ts", "snapshot": "settings-loading.png", "captureMode": "viewport" }
+      },
+      "dirty": {
+        "mobile": { "spec": "e2e/settings-route.states.visual.spec.ts", "snapshot": "settings-dirty.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/settings-route.states.visual.spec.ts", "snapshot": "settings-dirty.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/settings-route.states.visual.spec.ts", "snapshot": "settings-dirty.png", "captureMode": "viewport" }
+      },
+      "saving": {
+        "mobile": { "spec": "e2e/settings-route.states.visual.spec.ts", "snapshot": "settings-saving.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/settings-route.states.visual.spec.ts", "snapshot": "settings-saving.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/settings-route.states.visual.spec.ts", "snapshot": "settings-saving.png", "captureMode": "viewport" }
+      },
+      "saved": {
+        "mobile": { "spec": "e2e/settings-route.states.visual.spec.ts", "snapshot": "settings-saved.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/settings-route.states.visual.spec.ts", "snapshot": "settings-saved.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/settings-route.states.visual.spec.ts", "snapshot": "settings-saved.png", "captureMode": "viewport" }
+      },
+      "validation-error": {
+        "mobile": { "spec": "e2e/settings-critical.visual.spec.ts", "snapshot": "settings-dirty-validation.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/settings-critical.visual.spec.ts", "snapshot": "settings-dirty-validation.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/settings-critical.visual.spec.ts", "snapshot": "settings-dirty-validation.png", "captureMode": "viewport" }
+      },
+      "conflict": {
+        "mobile": { "spec": "e2e/settings-critical.visual.spec.ts", "snapshot": "settings-conflict.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/settings-critical.visual.spec.ts", "snapshot": "settings-conflict.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/settings-critical.visual.spec.ts", "snapshot": "settings-conflict.png", "captureMode": "viewport" }
+      },
+      "danger-confirmation": {
+        "mobile": { "spec": "e2e/settings-route.states.visual.spec.ts", "snapshot": "settings-danger-confirmation.png", "captureMode": "viewport" },
+        "tablet": { "spec": "e2e/settings-route.states.visual.spec.ts", "snapshot": "settings-danger-confirmation.png", "captureMode": "viewport" },
+        "desktop": { "spec": "e2e/settings-route.states.visual.spec.ts", "snapshot": "settings-danger-confirmation.png", "captureMode": "viewport" }
+      }
+    }
+  },
+  "assertions": {
+    "landmarks": { "source": "e2e/protected-workspace.quality.spec.ts", "patterns": ["axe.run", "landmarks"] },
+    "heading-order": { "source": "e2e/public-auth.visual.spec.ts", "patterns": ["getByRole(\"heading\"", "level: surface.level"] },
+    "accessible-names": { "source": "e2e/accessibility-release.spec.ts", "patterns": ["axe.run", "serious axe or contrast violations"] },
+    "keyboard-complete": { "source": "e2e/shared-controls.accessibility.spec.ts", "patterns": ["page.keyboard.press", "stable accessible name"] },
+    "focus-return": { "source": "e2e/protected-workspace.quality.spec.ts", "patterns": ["restore keyboard focus", "toBeFocused"] },
+    "escape-dismissal": { "source": "e2e/navigation.interaction.spec.ts", "patterns": ["page.keyboard.press(\"Escape\")", "restores the trigger"] },
+    "textual-chart-summary": { "source": "e2e/accessibility-release.spec.ts", "patterns": ["Latest bar|No bars are currently available"] },
+    "contrast-aa": { "source": "e2e/accessibility-release.spec.ts", "patterns": ["color-contrast", "axe.run"] },
+    "color-redundancy": { "source": "e2e/protected-workspace.quality.spec.ts", "patterns": ["financial meaning survives", "LONG|SHORT|Winner|Loser"] },
+    "color-vision-simulation": { "source": "e2e/protected-workspace.quality.spec.ts", "patterns": ["protanopia", "deuteranopia", "tritanopia"] },
+    "reduced-motion": { "source": "e2e/motion-preference.interaction.spec.ts", "patterns": ["reduced-motion preference", "reducedMotion: \"reduce\""] },
+    "compositor-only-repeated-motion": { "source": "e2e/motion-preference.interaction.spec.ts", "patterns": ["Performance.getMetrics", "LayoutCount"] },
+    "no-horizontal-overflow": { "source": "e2e/accessibility-resilience.certification.spec.ts", "patterns": ["horizontalOverflow", "toBeLessThanOrEqual(1)"] },
+    "zoom-200": { "source": "e2e/accessibility-resilience.certification.spec.ts", "project": "desktop", "patterns": ["Emulation.setPageScaleFactor", "pageScaleFactor: 2"] },
+    "coarse-pointer": { "source": "e2e/accessibility-resilience.certification.spec.ts", "project": "mobile", "patterns": ["(pointer: coarse)", "toBe(true)"] },
+    "safe-area": { "source": "e2e/protected-workspace.quality.spec.ts", "project": "mobile", "patterns": ["Emulation.setSafeAreaInsetsOverride", "non-zero safe-area insets preserve mobile navigation and controls"] },
+    "rtl": { "source": "e2e/accessibility-resilience.certification.spec.ts", "project": "desktop", "patterns": ["document.documentElement.dir = \"rtl\""] },
+    "long-content": { "source": "e2e/accessibility-resilience.certification.spec.ts", "project": "desktop", "patterns": ["Frankfurt Arbeitsbereichseinstellungen", "horizontalOverflow"] },
+    "touch-targets": { "source": "e2e/accessibility-resilience.certification.spec.ts", "project": "mobile", "patterns": ["item.height < 44", "item.width < 44"] },
+    "raw-route-chunk-budget": { "source": "scripts/check-ui-performance.mjs", "patterns": ["budget.rawBytes.routeChunk", "UI performance budget exceeded"] },
+    "sixteen-pane-interaction-budget": { "source": "e2e/chart-performance.spec.ts", "project": "low-power", "patterns": ["sixteenPaneFrameP95Ms", "sixteenPaneResizeStressP95Ms"] },
+    "performance-budget": { "source": "scripts/check-ui-performance.mjs", "patterns": ["ui-performance-budgets.json", "failures.length"] },
+    "server-rollout-fallback": { "source": "e2e/protected-workspace.quality.spec.ts", "project": "desktop", "patterns": ["server kill switch", "data-ui-version"] }
+  },
+  "assertionGaps": {}
+}

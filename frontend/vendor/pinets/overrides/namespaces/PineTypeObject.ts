@@ -1,0 +1,58 @@
+// 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+// EdgeLab modification, 2026-10-07: realtime construction capture and current-field shallow copies.
+// Original PineTS 0.11.0 source; licensed AGPL-3.0-only.
+export class PineTypeObject {
+    public get __def__() {
+        return this._definition;
+    }
+
+    /**
+     * Back-reference to the UDT factory that produced this instance.
+     * Used by `request.security_lower_tf`'s pure-builtin fast path to
+     * detect UDTs whose field defaults are all bare price builtins
+     * (e.g. `type candle { float o = open; float h = high; … }`) — when
+     * detected, the secondary's per-LTF-bar values can be synthesised
+     * directly from the candle stream without running any user script.
+     * Optional and nullable: instances created outside `Type().new` (or
+     * for legacy / direct constructions) leave this undefined and the
+     * fast path simply doesn't engage.
+     */
+    public _udt?: any;
+
+    constructor(private _definition: Record<string, string>, public context: any, _udt?: any) {
+        for (let key in _definition) {
+            this[key] = _definition[key];
+        }
+        this._udt = _udt;
+        this._udt?.__pineRealtimeCapture?.(this);
+    }
+
+    copy() {
+        // Each copy is a new object; collection/object fields retain their references.
+        // Preserve an absent field separately from an explicitly assigned undefined/na.
+        const current: Record<string, any> = Object.create(null);
+        for (const key of this._udt?._definitionKeys ?? Object.keys(this.__def__)) {
+            if (Object.prototype.hasOwnProperty.call(this, key)) current[key] = this[key];
+        }
+        return new PineTypeObject(current, this.context, this._udt);
+    }
+
+    toString() {
+        const obj = {};
+        for (let key in this.__def__) {
+            const val = this[key];
+            // Avoid circular references: stringify complex objects via their own toString
+            if (val !== null && val !== undefined && typeof val === 'object' && typeof val.toString === 'function' && !(val instanceof Array)) {
+                obj[key] = val.toString();
+            } else {
+                obj[key] = val;
+            }
+        }
+        try {
+            return JSON.stringify(obj);
+        } catch {
+            // Fallback if circular references still slip through
+            return '{' + Object.keys(obj).map(k => `"${k}":${String(obj[k])}`).join(',') + '}';
+        }
+    }
+}
